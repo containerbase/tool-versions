@@ -50,7 +50,7 @@ ENV COCOAPODS_VERSION=1.17.0
 ENV COMPOSER_VERSION=2.11.3
 
 # renovate: datasource=pypi depName=conan
-ENV CONAN_VERSION=2.34.0
+ENV CONAN_VERSION=2.35.0
 
 # renovate: datasource=pypi depName=copier
 ENV COPIER_VERSION=9.19.1
