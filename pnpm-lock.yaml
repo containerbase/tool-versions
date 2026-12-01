@@ -241,8 +241,8 @@ importers:
         specifier: 17.6.3
         version: 17.6.3
       nock:
-        specifier: 15.0.6
-        version: 15.0.6(supports-color@7.2.0)
+        specifier: 15.0.7
+        version: 15.0.7(supports-color@7.2.0)
       npm-run-all2:
         specifier: 9.1.0
         version: 9.1.0
@@ -494,8 +494,8 @@ packages:
   '@kwsites/promise-deferred@1.1.1':
     resolution: {integrity: sha512-GaHYm+c0O9MjZRu0ongGBRbinu8gVAMd2UZjji6jVmqKtZluZnptXGWhz1E8j8D2HJ3f/yMxKAUC0b+57wncIw==}
 
-  '@mswjs/interceptors@0.45.12':
-    resolution: {integrity: sha512-LLttQ/SSmseGFD/sNiHv9q34hd4gmPLN9uQdIIsU/V/o2AgTJm3dWoKHA4KTj0BzAans6CoEmpHYmp80yp69VA==}
+  '@mswjs/interceptors@0.45.14':
+    resolution: {integrity: sha512-2y8lEnhEKzgxSoALB7ibIPpUJ68YqWmvGjYO2D6Z4dAmMAr7kG9Poh6HiW1poT+okHGSr6LgsbqO8rDDH7MsSg==}
     engines: {node: '>=22'}
 
   '@napi-rs/wasm-runtime@1.2.6':
@@ -2730,8 +2730,8 @@ packages:
     resolution: {integrity: sha512-DLMUFnyCrRAncRJhDC2yNbSTcpEukp+nczID/na3XdIHQFokPveK69xel642cQHgUGszctsOSeCePqPpY25W6Q==}
     engines: {node: '>= 10'}
 
-  nock@15.0.6:
-    resolution: {integrity: sha512-eyOJ1wemcgJZ+PQC3lecfF3gQc2SAmGlQ4mHGfFXcOa/+7v0qjnX+ft/NV2F+4vCwzkXZqik3gS6ZIjh+QcigQ==}
+  nock@15.0.7:
+    resolution: {integrity: sha512-BH7UHCRo/zHX0PT0oyz6RH0KZwkYo6TiSF5eJ3gg8lrvtSW6aKiNAXTmWUbHxmjMfvvrTT0ygl7/WM15XoAthg==}
     engines: {node: '>=22.20.0'}
 
   node-domexception@1.0.0:
@@ -3961,7 +3961,7 @@ snapshots:
 
   '@kwsites/promise-deferred@1.1.1': {}
 
-  '@mswjs/interceptors@0.45.12(supports-color@7.2.0)':
+  '@mswjs/interceptors@0.45.14(supports-color@7.2.0)':
     dependencies:
       '@open-draft/until': 3.0.1
       '@types/debug': 4.1.13
@@ -6154,9 +6154,9 @@ snapshots:
 
   neotraverse@1.0.2: {}
 
-  nock@15.0.6(supports-color@7.2.0):
+  nock@15.0.7(supports-color@7.2.0):
     dependencies:
-      '@mswjs/interceptors': 0.45.12(supports-color@7.2.0)
+      '@mswjs/interceptors': 0.45.14(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
