@@ -22,7 +22,7 @@ ENV AUBE_VERSION=2.11.2
 ENV BAZELISK_VERSION=1.31.0
 
 # renovate: datasource=github-releases depName=buf packageName=bufbuild/buf
-ENV BUF_VERSION=1.75.0
+ENV BUF_VERSION=1.76.0
 
 # renovate: datasource=github-releases depName=buildx packageName=docker/buildx
 ENV BUILDX_VERSION=0.39.1
