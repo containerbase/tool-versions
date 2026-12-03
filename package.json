@@ -45,8 +45,8 @@
     "lint-staged": "17.6.3",
     "nock": "15.0.7",
     "npm-run-all2": "9.1.0",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009",
     "typescript": "7.0.2",
     "vitest": "5.1.2"
