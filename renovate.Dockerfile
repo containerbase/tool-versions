@@ -184,7 +184,7 @@ ENV KUSTOMIZE_VERSION=5.8.3
 ENV MAVEN_VERSION=3.10.2
 
 # renovate: datasource=pypi depName=mercurial
-ENV MERCURIAL_VERSION=7.2.5
+ENV MERCURIAL_VERSION=7.2.6
 
 # renovate: datasource=github-releases depName=mise packageName=jdx/mise
 ENV MISE_VERSION=2026.12.2
