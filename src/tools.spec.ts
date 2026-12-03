@@ -63,6 +63,7 @@ describe('tools', () => {
       ];
       expect(prebuilds).toEqual({
         composer: prebuild('composer', 'composer'),
+        devenv: prebuild('devenv'),
         erlang: prebuild('erlang', 'docker'),
         flutter: prebuild('flutter', 'npm'),
         git: prebuild('git'),
