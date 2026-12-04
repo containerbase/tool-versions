@@ -322,7 +322,7 @@ ENV TERRAFORM_VERSION=1.17.3
 ENV TOFU_VERSION=1.13.11
 
 # renovate: datasource=pypi depName=uv
-ENV UV_VERSION=0.13.12
+ENV UV_VERSION=0.13.13
 
 # renovate: datasource=github-releases depName=vendir packageName=vmware-tanzu/carvel-vendir
 ENV VENDIR_VERSION=0.47.0
