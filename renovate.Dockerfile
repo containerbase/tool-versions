@@ -295,7 +295,7 @@ ENV RUBY_VERSION=4.0.10
 ENV RUST_VERSION=1.100.1
 
 # renovate: datasource=github-releases depName=sbt packageName=sbt/sbt
-ENV SBT_VERSION=1.13.1
+ENV SBT_VERSION=1.13.2
 
 # renovate: datasource=github-releases depName=sbt packageName=sbt/sbt
 ENV SBT_VERSION=2.1.2
