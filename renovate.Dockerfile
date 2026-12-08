@@ -76,6 +76,9 @@ ENV DOCKER_VERSION=28.5.2
 # renovate: datasource=github-releases depName=devbox packageName=jetify-com/devbox
 ENV DEVBOX_VERSION=0.23.0
 
+# renovate: datasource=github-releases depName=devenv packageName=containerbase/devenv-prebuild
+ENV DEVENV_VERSION=2.4.0
+
 # renovate: datasource=github-releases depName=docker-compose packageName=docker/compose
 ENV DOCKER_COMPOSE_VERSION=5.8.1
 

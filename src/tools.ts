@@ -18,7 +18,10 @@ import { nightlyDate } from './versioning.ts';
  * Each entry replaces the metadata of the package for its tool and names the
  * containerbase pull request, the bump of `@containerbase/base` removes it.
  */
-export const toolExceptions: Record<string, ToolMetadata> = {};
+export const toolExceptions: Record<string, ToolMetadata> = {
+  // containerbase/base#7373
+  devenv: { minVersion: '2.3.1' },
+};
 
 /** The metadata of the tools: the ones of `@containerbase/base` and the exceptions. */
 export const toolMetadata: Record<string, ToolMetadata> = { ...tools, ...toolExceptions };
@@ -80,6 +83,7 @@ export const toolSources: Record<string, ToolSource> = {
   dart: { datasource: 'dart-version', packageName: 'dart', versioning: 'npm' },
   deno: github('denoland/deno', 'deno'),
   devbox: github('jetify-com/devbox'),
+  devenv: prebuild('devenv'),
   docker: github('moby/moby'),
   dotnet: { datasource: 'dotnet-version', packageName: 'dotnet-sdk', versioning: 'semver' },
   'docker-compose': github('docker/compose'),
@@ -206,6 +210,7 @@ export const toolLinks: Record<string, ToolLinks> = {
     sourceUrl: 'https://github.com/jetify-com/devbox',
     homepage: 'https://www.jetify.com/devbox',
   },
+  devenv: { sourceUrl: 'https://github.com/cachix/devenv', homepage: 'https://devenv.sh' },
   docker: { sourceUrl: 'https://github.com/moby/moby', homepage: 'https://www.docker.com' },
   dotnet: { sourceUrl: 'https://github.com/dotnet/sdk', homepage: 'https://dotnet.microsoft.com' },
   'docker-compose': {
