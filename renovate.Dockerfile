@@ -56,7 +56,7 @@ ENV CONAN_VERSION=2.35.0
 ENV COPIER_VERSION=9.19.1
 
 # renovate: datasource=npm depName=corepack
-ENV COREPACK_VERSION=0.36.0
+ENV COREPACK_VERSION=0.37.0
 
 # renovate: datasource=github-releases depName=deno packageName=denoland/deno
 ENV DENO_VERSION=2.9.8
