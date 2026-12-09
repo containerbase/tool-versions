@@ -59,7 +59,7 @@ ENV COPIER_VERSION=9.19.1
 ENV COREPACK_VERSION=0.37.0
 
 # renovate: datasource=github-releases depName=deno packageName=denoland/deno
-ENV DENO_VERSION=2.9.8
+ENV DENO_VERSION=2.9.9
 
 # renovate: datasource=dotnet-version depName=dotnet packageName=dotnet-sdk
 ENV DOTNET_VERSION=8.0.428
