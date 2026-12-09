@@ -47,7 +47,7 @@ ENV CHECKOV_VERSION=3.4.14
 ENV COCOAPODS_VERSION=1.17.0
 
 # renovate: datasource=github-releases depName=composer packageName=containerbase/composer-prebuild
-ENV COMPOSER_VERSION=2.11.3
+ENV COMPOSER_VERSION=2.11.4
 
 # renovate: datasource=pypi depName=conan
 ENV CONAN_VERSION=2.35.0
