@@ -190,7 +190,7 @@ ENV MAVEN_VERSION=3.10.2
 ENV MERCURIAL_VERSION=7.2.6
 
 # renovate: datasource=github-releases depName=mise packageName=jdx/mise
-ENV MISE_VERSION=2026.12.5
+ENV MISE_VERSION=2026.12.6
 
 # renovate: datasource=github-releases depName=mono packageName=containerbase/mono-prebuild
 ENV MONO_VERSION=6.14.1
