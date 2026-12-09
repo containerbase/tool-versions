@@ -68,7 +68,7 @@ ENV DOTNET_VERSION=8.0.428
 ENV DOTNET_VERSION=9.0.321
 
 # renovate: datasource=dotnet-version depName=dotnet packageName=dotnet-sdk
-ENV DOTNET_VERSION=10.0.404
+ENV DOTNET_VERSION=10.0.405
 
 # renovate: datasource=github-releases depName=docker packageName=moby/moby
 ENV DOCKER_VERSION=28.5.2
