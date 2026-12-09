@@ -205,7 +205,7 @@ ENV NODE_VERSION=22.24.0
 ENV NODE_VERSION=24.24.0
 
 # renovate: datasource=node-version depName=node versioning=node
-ENV NODE_VERSION=26.14.0
+ENV NODE_VERSION=26.15.0
 
 # renovate: datasource=npm depName=npm
 ENV NPM_VERSION=10.9.11
