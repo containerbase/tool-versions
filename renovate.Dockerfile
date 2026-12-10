@@ -13,7 +13,7 @@ FROM scratch
 ENV APKO_VERSION=1.5.14
 
 # renovate: datasource=github-releases depName=apm packageName=microsoft/apm
-ENV APM_VERSION=0.40.0
+ENV APM_VERSION=0.40.1
 
 # renovate: datasource=github-releases depName=aube packageName=jdx/aube
 ENV AUBE_VERSION=2.11.3
