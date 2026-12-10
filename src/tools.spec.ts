@@ -379,7 +379,7 @@ describe('tools', () => {
         typeof template === 'object' && template.computeMissing ? [tool] : [],
       );
 
-      expect(computed.sort()).toEqual(['aube', 'bazelisk', 'protoc', 'scala']);
+      expect(computed.sort()).toEqual(['aube', 'bazelisk', 'protoc', 'rebar3', 'scala']);
       expect(old.sort()).toEqual([
         'buildx',
         'docker-compose',
@@ -456,6 +456,10 @@ describe('tools', () => {
       const scala = toolFiles['scala'];
       expect(typeof scala === 'object' ? scala.files('2.13.16') : []).toEqual([
         { name: 'scala-2.13.16.tgz' },
+      ]);
+      const rebar3 = toolFiles['rebar3'];
+      expect(typeof rebar3 === 'object' ? rebar3.files('3.28.1') : []).toEqual([
+        { name: 'rebar3' },
       ]);
     });
 
