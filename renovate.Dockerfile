@@ -122,7 +122,7 @@ ENV GOLANG_VERSION=1.27.5
 ENV GRADLE_VERSION=8.14.8
 
 # renovate: datasource=gradle-version depName=gradle versioning=gradle
-ENV GRADLE_VERSION=9.9.3
+ENV GRADLE_VERSION=9.9.4
 
 # renovate: datasource=dart-version depName=dart
 ENV DART_VERSION=3.14.3
