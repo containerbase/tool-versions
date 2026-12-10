@@ -98,7 +98,7 @@ ENV ERLANG_VERSION=29.2.0.0
 ENV FLUTTER_VERSION=3.50.2
 
 # renovate: datasource=github-releases depName=flux packageName=fluxcd/flux2
-ENV FLUX_VERSION=2.10.1
+ENV FLUX_VERSION=2.10.2
 
 # renovate: datasource=github-releases depName=gh packageName=cli/cli
 ENV GH_VERSION=2.106.1
