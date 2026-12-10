@@ -92,7 +92,7 @@ ENV ERLANG_VERSION=27.3.4.21
 ENV ERLANG_VERSION=28.5.0.10
 
 # renovate: datasource=github-releases depName=erlang packageName=containerbase/erlang-prebuild versioning=semver-extended
-ENV ERLANG_VERSION=29.1.3.0
+ENV ERLANG_VERSION=29.2.0.0
 
 # renovate: datasource=github-releases depName=flutter packageName=containerbase/flutter-prebuild
 ENV FLUTTER_VERSION=3.50.2
