@@ -86,7 +86,7 @@ ENV DOCKER_COMPOSE_VERSION=5.8.1
 ENV ELIXIR_VERSION=1.20.5
 
 # renovate: datasource=github-releases depName=erlang packageName=containerbase/erlang-prebuild versioning=semver-extended
-ENV ERLANG_VERSION=27.3.4.20
+ENV ERLANG_VERSION=27.3.4.21
 
 # renovate: datasource=github-releases depName=erlang packageName=containerbase/erlang-prebuild versioning=semver-extended
 ENV ERLANG_VERSION=28.5.0.9
