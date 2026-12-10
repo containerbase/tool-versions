@@ -22,7 +22,7 @@ export const toolExceptions: Record<string, ToolMetadata> = {
   // containerbase/base#7373
   devenv: { minVersion: '2.3.1' },
   // containerbase/base#8658
-  rebar3: { parent: 'erlang', minVersion: '3.16.0' },
+  rebar3: { parent: 'erlang', minVersion: '3.16.1' },
 };
 
 /** The metadata of the tools: the ones of `@containerbase/base` and the exceptions. */
