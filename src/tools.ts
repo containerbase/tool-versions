@@ -21,6 +21,8 @@ import { nightlyDate } from './versioning.ts';
 export const toolExceptions: Record<string, ToolMetadata> = {
   // containerbase/base#7373
   devenv: { minVersion: '2.3.1' },
+  // containerbase/base#8658
+  rebar3: { parent: 'erlang', minVersion: '3.16.0' },
 };
 
 /** The metadata of the tools: the ones of `@containerbase/base` and the exceptions. */
@@ -130,6 +132,7 @@ export const toolSources: Record<string, ToolSource> = {
   poetry: { datasource: 'pypi', packageName: 'poetry', versioning: 'pep440' },
   powershell: github('PowerShell/PowerShell'),
   python: prebuild('python', 'python'),
+  rebar3: github('erlang/rebar3'),
   renovate: { datasource: 'npm', packageName: 'renovate', versioning: 'npm' },
   ruby: prebuild('ruby', 'ruby'),
   rust: {
@@ -291,6 +294,7 @@ export const toolLinks: Record<string, ToolLinks> = {
   },
   powershell: { sourceUrl: 'https://github.com/PowerShell/PowerShell' },
   python: { sourceUrl: 'https://github.com/python/cpython', homepage: 'https://www.python.org' },
+  rebar3: { sourceUrl: 'https://github.com/erlang/rebar3', homepage: 'https://rebar3.org' },
   renovate: {
     sourceUrl: 'https://github.com/renovatebot/renovate',
     homepage: 'https://docs.renovatebot.com',
@@ -558,6 +562,12 @@ export const toolFiles: Record<string, ToolFiles> = {
       (arch, v) => `protoc-${v}-linux-${arch}.zip`,
     ),
     // the releases have no checksums
+    checksum: { compute: true },
+  },
+  rebar3: {
+    // the escript runs on every architecture
+    files: () => [{ name: 'rebar3' }],
+    // the releases only have sigstore bundles, the GitHub digest is used when there is one
     checksum: { compute: true },
   },
   sbt: {
