@@ -143,7 +143,7 @@ ENV HELM_VERSION=4.3.3
 ENV JB_VERSION=0.6.0.2
 
 # renovate: datasource=github-releases depName=helmfile packageName=helmfile/helmfile
-ENV HELMFILE_VERSION=1.8.7
+ENV HELMFILE_VERSION=1.9.0
 
 # renovate: datasource=java-version depName=java packageName=java-jdk?os=linux&architecture=x64
 ENV JAVA_VERSION=8.0.514+1
