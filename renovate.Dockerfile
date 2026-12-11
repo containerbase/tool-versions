@@ -184,7 +184,7 @@ ENV KUBECTL_VERSION=1.37.4
 ENV KUSTOMIZE_VERSION=5.8.3
 
 # renovate: datasource=maven depName=maven packageName=org.apache.maven:apache-maven versioning=maven
-ENV MAVEN_VERSION=3.10.2
+ENV MAVEN_VERSION=3.10.3
 
 # renovate: datasource=pypi depName=mercurial
 ENV MERCURIAL_VERSION=7.2.6
