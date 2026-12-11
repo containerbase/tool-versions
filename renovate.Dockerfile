@@ -95,7 +95,7 @@ ENV ERLANG_VERSION=28.5.0.10
 ENV ERLANG_VERSION=29.2.0.0
 
 # renovate: datasource=github-releases depName=flutter packageName=containerbase/flutter-prebuild
-ENV FLUTTER_VERSION=3.50.2
+ENV FLUTTER_VERSION=3.50.3
 
 # renovate: datasource=github-releases depName=flux packageName=fluxcd/flux2
 ENV FLUX_VERSION=2.10.2
