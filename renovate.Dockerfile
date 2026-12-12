@@ -315,6 +315,9 @@ ENV SKOPEO_VERSION=1.25.2
 # renovate: datasource=github-releases depName=sops packageName=getsops/sops
 ENV SOPS_VERSION=3.13.3
 
+# renovate: datasource=github-releases depName=subrosa packageName=rebasedinc/subrosa
+ENV SUBROSA_VERSION=0.1.0
+
 # renovate: datasource=docker depName=swift versioning=docker
 ENV SWIFT_VERSION=6.4.3
 
