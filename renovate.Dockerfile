@@ -250,7 +250,7 @@ ENV PIPENV_VERSION=2026.12.6
 ENV PIXI_VERSION=0.86.0
 
 # renovate: datasource=npm depName=pnpm
-ENV PNPM_VERSION=10.34.9
+ENV PNPM_VERSION=10.34.10
 
 # renovate: datasource=npm depName=pnpm
 ENV PNPM_VERSION=11.29.0
