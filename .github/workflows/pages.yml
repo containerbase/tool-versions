@@ -47,7 +47,7 @@ jobs:
           show-progress: false
 
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@be95d2934fcb73e202c69aed40bf85b1efe618ba # v5.6.2
+        uses: containerbase/internal-tools/setup@c5d9bd373a149b915b41a96b2cadd00fbe1d2101 # v5.6.3
         with:
           checkout: false
 
