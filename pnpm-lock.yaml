@@ -189,8 +189,8 @@ importers:
   .:
     dependencies:
       '@containerbase/base':
-        specifier: 15.1.30
-        version: 15.1.30(zod@4.6.7)
+        specifier: 15.1.32
+        version: 15.1.32(zod@4.6.7)
       '@nodable/compact-builder':
         specifier: 2.0.1
         version: 2.0.1
@@ -416,6 +416,15 @@ packages:
 
   '@containerbase/base@15.1.30':
     resolution: {integrity: sha512-i8D2Caesw2wJJrdcpPz69gFUQwA2HHamFvJeMQsrr/SzWkeN+p43men0lXseALyHamzsQvtLl0C+VYSELrULWg==}
+    engines: {node: '>=24.10.0'}
+    peerDependencies:
+      zod: ^4.0.0
+    peerDependenciesMeta:
+      zod:
+        optional: true
+
+  '@containerbase/base@15.1.32':
+    resolution: {integrity: sha512-uiWgcFaczkAW2PBgZ5xYklwYKPW/DrVs73ARY69IuMPEasfx1ubXqs//bfPg6ss/bLPFjDDpkCzB8COHZiT77Q==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -3893,6 +3902,12 @@ snapshots:
     optionalDependencies:
       zod: 4.6.7
 
+  '@containerbase/base@15.1.32(zod@4.6.7)':
+    dependencies:
+      semver: 7.8.6
+    optionalDependencies:
+      zod: 4.6.7
+
   '@containerbase/istanbul-reports-html@2.0.28':
     dependencies:
       istanbul-reports: 3.2.0
@@ -4437,7 +4452,7 @@ snapshots:
 
   '@renovatebot/osv-offline-db@4.5.13(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.30(zod@4.6.7)
+      '@containerbase/base': 15.1.32(zod@4.6.7)
       debug: 4.4.3(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
