@@ -196,7 +196,7 @@ ENV MISE_VERSION=2026.12.7
 ENV MONO_VERSION=6.14.1
 
 # renovate: datasource=github-releases depName=nix packageName=containerbase/nix-prebuild
-ENV NIX_VERSION=2.36.0
+ENV NIX_VERSION=2.36.1
 
 # renovate: datasource=node-version depName=node versioning=node
 ENV NODE_VERSION=22.24.0
