@@ -15,7 +15,6 @@ overrides:
 
 # our own and renovate's packages are used right after their release, like in the renovate config
 minimumReleaseAgeExclude:
-  - '@containerbase/base'
-  - '@containerbase/oxlint-plugin'
+  - '@containerbase/*'
   - '@renovatebot/*'
   - renovate
