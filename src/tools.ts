@@ -429,6 +429,43 @@ function elixirConstraints(
     return undefined;
   }
   const [, min, max] = range;
+  return otpConstraints(min, max);
+}
+
+/**
+ * The supported OTP majors of the rebar3 releases: the first release (major *
+ * 1000000 + minor * 1000 + patch), the oldest and the newest OTP major. From
+ * https://github.com/erlang/rebar3#compatibility-between-rebar3-and-erlangotp
+ */
+const rebar3OtpRanges: [number, number, number][] = [
+  [3028000, 27, 29],
+  [3025001, 26, 28],
+  [3022001, 25, 27],
+  [3021000, 24, 26],
+  [3019000, 23, 25],
+  [3016001, 22, 24],
+];
+
+/**
+ * The erlang constraint of a rebar3 release from its compatibility table, with
+ * the same fallback to the oldest erlang containerbase can install as elixir.
+ * @param version - the rebar3 version
+ * @returns the constraints, or `undefined` for an unknown release
+ */
+function rebar3Constraints(version: string): Record<string, string> | undefined {
+  const { major = 0, minor = 0, patch = 0 } = semver.parse(version) ?? {};
+  const release = major * 1000000 + minor * 1000 + patch;
+  const range = rebar3OtpRanges.find(([from]) => release >= from);
+  return range && otpConstraints(range[1], range[2]);
+}
+
+/**
+ * The erlang constraint of the OTP majors from `min` to `max`, or of the
+ * oldest erlang containerbase can install when `max` is older.
+ * @param min - the oldest OTP major
+ * @param max - the newest OTP major
+ */
+function otpConstraints(min: number, max: number): Record<string, string> {
   return max < oldestErlangMajor
     ? { erlang: `>=${oldestErlangMajor} <${oldestErlangMajor + 1}` }
     : { erlang: `>=${min} <${max + 1}` };
@@ -567,6 +604,7 @@ export const toolFiles: Record<string, ToolFiles> = {
   rebar3: {
     // the escript runs on every architecture
     files: () => [{ name: 'rebar3' }],
+    constraints: rebar3Constraints,
     // the releases only have sigstore bundles, the GitHub digest is used when there is one
     checksum: { compute: true },
   },
