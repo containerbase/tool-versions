@@ -422,8 +422,7 @@ function elixirConstraints(
   if (majors.length) {
     return { erlang: `>=${Math.min(...majors)} <${Math.max(...majors) + 1}` };
   }
-  const { major = 0, minor = 0, patch = 0 } = semver.parse(version) ?? {};
-  const release = major * 1000000 + minor * 1000 + patch;
+  const release = releaseNumber(version);
   const range = release < 1014000 ? elixirOtpRanges.find(([from]) => release >= from) : undefined;
   if (!range) {
     return undefined;
@@ -453,10 +452,19 @@ const rebar3OtpRanges: [number, number, number][] = [
  * @returns the constraints, or `undefined` for an unknown release
  */
 function rebar3Constraints(version: string): Record<string, string> | undefined {
-  const { major = 0, minor = 0, patch = 0 } = semver.parse(version) ?? {};
-  const release = major * 1000000 + minor * 1000 + patch;
+  const release = releaseNumber(version);
   const range = rebar3OtpRanges.find(([from]) => release >= from);
   return range && otpConstraints(range[1], range[2]);
+}
+
+/**
+ * The release number of a version, major * 1000000 + minor * 1000 + patch, or
+ * 0 for an unparsable version.
+ * @param version - the version
+ */
+function releaseNumber(version: string): number {
+  const { major = 0, minor = 0, patch = 0 } = semver.parse(version) ?? {};
+  return major * 1000000 + minor * 1000 + patch;
 }
 
 /**
