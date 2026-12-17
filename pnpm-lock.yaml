@@ -189,8 +189,8 @@ importers:
   .:
     dependencies:
       '@containerbase/base':
-        specifier: 15.1.40
-        version: 15.1.40(zod@4.6.7)
+        specifier: 15.1.41
+        version: 15.1.41(zod@4.6.7)
       '@nodable/compact-builder':
         specifier: 2.0.1
         version: 2.0.1
@@ -423,8 +423,8 @@ packages:
       zod:
         optional: true
 
-  '@containerbase/base@15.1.40':
-    resolution: {integrity: sha512-/B61Fe8pyW1FJfe1uEawv7T1J556p2+57Be2k8eISWKjGZQlV9DFxmvdr44qBHmrFu03y3/1ocAuRIIMtqSteQ==}
+  '@containerbase/base@15.1.41':
+    resolution: {integrity: sha512-7SoT8Gf/UFoGK0PDoIj69J3WE6JY+nHVoT792AWDsr8OmpN7BHKMZIrVrlmP/ZjtJCmyXLbgZaXVwkkMOcG9YA==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -3902,7 +3902,7 @@ snapshots:
     optionalDependencies:
       zod: 4.6.7
 
-  '@containerbase/base@15.1.40(zod@4.6.7)':
+  '@containerbase/base@15.1.41(zod@4.6.7)':
     dependencies:
       semver: 7.8.6
     optionalDependencies:
@@ -4452,7 +4452,7 @@ snapshots:
 
   '@renovatebot/osv-offline-db@4.5.13(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.40(zod@4.6.7)
+      '@containerbase/base': 15.1.41(zod@4.6.7)
       debug: 4.4.3(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
