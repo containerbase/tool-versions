@@ -229,7 +229,7 @@ ENV PAKET_VERSION=9.0.2
 ENV PDM_VERSION=2.29.8
 
 # renovate: datasource=github-releases depName=php packageName=containerbase/php-prebuild
-ENV PHP_VERSION=8.2.36
+ENV PHP_VERSION=8.2.37
 
 # renovate: datasource=github-releases depName=php packageName=containerbase/php-prebuild
 ENV PHP_VERSION=8.3.37
