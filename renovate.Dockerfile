@@ -235,7 +235,7 @@ ENV PHP_VERSION=8.2.37
 ENV PHP_VERSION=8.3.38
 
 # renovate: datasource=github-releases depName=php packageName=containerbase/php-prebuild
-ENV PHP_VERSION=8.4.28
+ENV PHP_VERSION=8.4.29
 
 # renovate: datasource=github-releases depName=php packageName=containerbase/php-prebuild
 ENV PHP_VERSION=8.5.13
