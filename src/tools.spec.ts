@@ -12,6 +12,16 @@ import {
 } from './tools.ts';
 
 describe('tools', () => {
+  it('maps the Subrosa release tag and both GNU/Linux checksum sidecars', () => {
+    const template = toolFiles['subrosa'] as AssetTemplate;
+    expect(tagPrefixes(template)).toEqual(['subrosa-v']);
+    expect(template.files('0.1.0')).toEqual([
+      { arch: 'amd64', name: 'subrosa-x86_64-unknown-linux-gnu.tar.gz' },
+      { arch: 'arm64', name: 'subrosa-aarch64-unknown-linux-gnu.tar.gz' },
+    ]);
+    expect(template.checksum).toEqual({ sidecar: ['.sha256'] });
+  });
+
   describe('toolExceptions', () => {
     // once `@containerbase/base` has the tool with every field of the exception,
     // its bump fails until the exception is removed
