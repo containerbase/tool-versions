@@ -21,7 +21,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@9efcb066f61a30be2dfa6ae95bf068c4fee621da # v5.6.6
+        uses: containerbase/internal-tools/setup@d1d1bd0cd2f8802fe5f9f17750e4294a92f36dbb # v5.6.7
         with:
           save-cache: true
 
@@ -37,7 +37,7 @@ jobs:
 
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@9efcb066f61a30be2dfa6ae95bf068c4fee621da # v5.6.6
+        uses: containerbase/internal-tools/setup@d1d1bd0cd2f8802fe5f9f17750e4294a92f36dbb # v5.6.7
 
       - name: lint
         run: |
@@ -68,7 +68,7 @@ jobs:
 
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@9efcb066f61a30be2dfa6ae95bf068c4fee621da # v5.6.6
+        uses: containerbase/internal-tools/setup@d1d1bd0cd2f8802fe5f9f17750e4294a92f36dbb # v5.6.7
 
       - name: test
         run: pnpm test
