@@ -16,7 +16,7 @@ ENV APKO_VERSION=1.5.22
 ENV APM_VERSION=0.42.0
 
 # renovate: datasource=github-releases depName=aube packageName=jdx/aube
-ENV AUBE_VERSION=2.12.1
+ENV AUBE_VERSION=2.13.0
 
 # renovate: datasource=github-releases depName=bazelisk packageName=bazelbuild/bazelisk
 ENV BAZELISK_VERSION=1.31.0
