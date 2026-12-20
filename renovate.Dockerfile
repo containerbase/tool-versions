@@ -256,7 +256,7 @@ ENV PNPM_VERSION=10.34.10
 ENV PNPM_VERSION=11.29.1
 
 # renovate: datasource=npm depName=pnpm
-ENV PNPM_VERSION=12.30.0
+ENV PNPM_VERSION=12.30.1
 
 # renovate: datasource=pypi depName=poetry
 ENV POETRY_VERSION=2.5.3
