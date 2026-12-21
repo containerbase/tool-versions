@@ -301,7 +301,7 @@ ENV RUST_VERSION=1.100.1
 ENV SBT_VERSION=1.13.2
 
 # renovate: datasource=github-releases depName=sbt packageName=sbt/sbt
-ENV SBT_VERSION=2.1.3
+ENV SBT_VERSION=2.1.4
 
 # renovate: datasource=github-releases depName=scala packageName=scala/scala
 ENV SCALA_VERSION=2.12.21
