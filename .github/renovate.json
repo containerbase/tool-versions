@@ -25,6 +25,12 @@
       "extractVersion": "^jq-(?<version>.+)$"
     },
     {
+      "description": "Strip the Subrosa release tag prefix",
+      "matchFileNames": ["renovate.Dockerfile"],
+      "matchPackageNames": ["rebasedinc/subrosa"],
+      "extractVersion": "^subrosa-v(?<version>.+)$"
+    },
+    {
       "description": "Update pnpm in the rebuild trigger file and the repo's own pnpm in one PR to save CI runs; no separate patch branch, which would split the group",
       "matchPackageNames": ["pnpm"],
       "groupName": "pnpm",

@@ -21,6 +21,8 @@ import { nightlyDate } from './versioning.ts';
 export const toolExceptions: Record<string, ToolMetadata> = {
   // containerbase/base#7373
   devenv: { minVersion: '2.3.1' },
+  // containerbase/base#8634
+  subrosa: {},
 };
 
 /** The metadata of the tools: the ones of `@containerbase/base` and the exceptions. */
@@ -141,6 +143,7 @@ export const toolSources: Record<string, ToolSource> = {
   scala: github('scala/scala'),
   skopeo: prebuild('skopeo'),
   sops: github('getsops/sops'),
+  subrosa: github('rebasedinc/subrosa'),
   swift: { datasource: 'swift-releases', packageName: 'swift', versioning: 'semver-coerced' },
   terraform: {
     datasource: 'hashicorp-releases',
@@ -301,6 +304,7 @@ export const toolLinks: Record<string, ToolLinks> = {
   scala: { sourceUrl: 'https://github.com/scala/scala', homepage: 'https://www.scala-lang.org' },
   skopeo: { sourceUrl: 'https://github.com/containers/skopeo' },
   sops: { sourceUrl: 'https://github.com/getsops/sops', homepage: 'https://getsops.io' },
+  subrosa: { sourceUrl: 'https://github.com/rebasedinc/subrosa', homepage: 'https://subrosa.sh' },
   swift: { sourceUrl: 'https://github.com/swiftlang/swift', homepage: 'https://www.swift.org' },
   terraform: {
     sourceUrl: 'https://github.com/hashicorp/terraform',
@@ -569,6 +573,11 @@ export const toolFiles: Record<string, ToolFiles> = {
   sops: {
     files: perArch(goArch, (arch, v) => `sops-v${v}.linux.${arch}`),
     checksum: { list: (v) => `sops-v${v}.checksums.txt` },
+  },
+  subrosa: {
+    tagPrefix: 'subrosa-v',
+    files: perArch(unameArch, (arch) => `subrosa-${arch}-unknown-linux-gnu.tar.gz`),
+    checksum: { sidecar: ['.sha256'] },
   },
   tofu: {
     files: perArch(goArch, (arch, v) => `tofu_${v}_linux_${arch}.tar.gz`),
