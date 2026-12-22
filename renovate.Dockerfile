@@ -226,7 +226,7 @@ ENV NUB_VERSION=0.11.5
 ENV PAKET_VERSION=9.0.2
 
 # renovate: datasource=pypi depName=pdm
-ENV PDM_VERSION=2.29.8
+ENV PDM_VERSION=2.30.0
 
 # renovate: datasource=github-releases depName=php packageName=containerbase/php-prebuild
 ENV PHP_VERSION=8.2.37
