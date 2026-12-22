@@ -53,7 +53,7 @@ ENV COMPOSER_VERSION=2.11.4
 ENV CONAN_VERSION=2.36.0
 
 # renovate: datasource=pypi depName=copier
-ENV COPIER_VERSION=9.19.1
+ENV COPIER_VERSION=9.19.2
 
 # renovate: datasource=npm depName=corepack
 ENV COREPACK_VERSION=0.37.0
