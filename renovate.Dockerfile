@@ -74,7 +74,7 @@ ENV DOTNET_VERSION=10.0.405
 ENV DOCKER_VERSION=28.5.2
 
 # renovate: datasource=github-releases depName=devbox packageName=jetify-com/devbox
-ENV DEVBOX_VERSION=0.23.1
+ENV DEVBOX_VERSION=0.23.2
 
 # renovate: datasource=github-releases depName=devenv packageName=containerbase/devenv-prebuild
 ENV DEVENV_VERSION=2.4.0
