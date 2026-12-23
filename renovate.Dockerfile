@@ -220,7 +220,7 @@ ENV NPM_VERSION=12.2.3
 ENV NUGET_VERSION=7.9.1
 
 # renovate: datasource=github-releases depName=nub packageName=nubjs/nub
-ENV NUB_VERSION=0.11.7
+ENV NUB_VERSION=0.11.8
 
 # renovate: datasource=nuget depName=Paket
 ENV PAKET_VERSION=9.0.2
