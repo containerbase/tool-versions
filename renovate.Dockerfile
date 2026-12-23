@@ -35,7 +35,7 @@ ENV BUN_VERSION=1.5.0
 ENV BUNDLER_VERSION=2.7.2
 
 # renovate: datasource=rubygems depName=bundler versioning=ruby
-ENV BUNDLER_VERSION=4.1.3
+ENV BUNDLER_VERSION=4.1.4
 
 # renovate: datasource=github-releases depName=cabal packageName=haskell/cabal versioning=docker
 ENV CABAL_VERSION=3.18.2.0
