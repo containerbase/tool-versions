@@ -195,8 +195,8 @@ importers:
         specifier: 2.0.1
         version: 2.0.1
       '@nodable/flexible-xml-parser':
-        specifier: 1.11.4
-        version: 1.11.4
+        specifier: 1.11.5
+        version: 1.11.5
       '@renovatebot/pep440':
         specifier: 6.0.1
         version: 6.0.1
@@ -517,8 +517,8 @@ packages:
   '@nodable/entities@3.1.0':
     resolution: {integrity: sha512-LsS/DjHr+uDM647Gru/cA8+J3a3HfhttwCKLyuoyN7yXTFCxKBtSgMQBvrW9yNPa2/zDRUNuGPaH5QUFoa4arQ==}
 
-  '@nodable/flexible-xml-parser@1.11.4':
-    resolution: {integrity: sha512-KzMTEsfLL9OQL7E7TWVM+8dXpwuhteW8jCrmaT+mQaE4NlZhs6AHzfkpY4kTT0qVSeV/lDPKRJW63QwiYjG+kA==}
+  '@nodable/flexible-xml-parser@1.11.5':
+    resolution: {integrity: sha512-H/iEMQVBVdGA+ugLdzUozlqplE/rZ/Vd6SweEelNOe5ArUBkeCfNenx8phtrd54hUTAzZg+rqL5WCt/ILrseig==}
 
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
@@ -3548,8 +3548,8 @@ packages:
     resolution: {integrity: sha512-LwyucHy0uhWqbrOkh9cBluZBeNVxzHjDaE9mwepZG3n3ZlbM4v3ndrFw51zW/NXYFFqP+QWZ72ihtLWTh05e4Q==}
     engines: {node: '>=10.13'}
 
-  xml-naming@0.3.0:
-    resolution: {integrity: sha512-ghig2TBE/H11aOVgmahA3MhimvkBr6JIYknH/Dhdk10nXwdbIqBJsbfMxpvFPG8bAw77gN29aQWvKpmVoPlvPQ==}
+  xml-naming@0.3.1:
+    resolution: {integrity: sha512-EJ9yNAfjrIz2z7chbVlj4CD3HkPxXNPD6U6LzhKEfIFlRmEHtl7CN6C0qdPGL4hplTuj2wePPgIZN8aklE/2Og==}
     engines: {node: '>=16.0.0'}
 
   xmldoc@3.0.0:
@@ -4027,12 +4027,12 @@ snapshots:
 
   '@nodable/entities@3.1.0': {}
 
-  '@nodable/flexible-xml-parser@1.11.4':
+  '@nodable/flexible-xml-parser@1.11.5':
     dependencies:
       '@nodable/base-output-builder': 2.0.1
       '@nodable/compact-builder': 2.0.1
       path-expression-matcher: 1.6.2
-      xml-naming: 0.3.0
+      xml-naming: 0.3.1
 
   '@nodelib/fs.scandir@2.1.5':
     dependencies:
@@ -7129,7 +7129,7 @@ snapshots:
       js-yaml: 4.3.2
       write-file-atomic: 3.0.3
 
-  xml-naming@0.3.0: {}
+  xml-naming@0.3.1: {}
 
   xmldoc@3.0.0:
     dependencies:
