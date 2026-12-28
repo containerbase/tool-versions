@@ -259,7 +259,7 @@ ENV PNPM_VERSION=11.29.1
 ENV PNPM_VERSION=12.30.1
 
 # renovate: datasource=pypi depName=poetry
-ENV POETRY_VERSION=2.5.3
+ENV POETRY_VERSION=2.5.4
 
 # renovate: datasource=github-releases depName=protoc packageName=protocolbuffers/protobuf versioning=docker
 ENV PROTOC_VERSION=36.2
