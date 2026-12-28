@@ -312,6 +312,25 @@ describe('tools', () => {
       },
     );
 
+    it.each([
+      ['3.28.0', '>=27 <30'],
+      ['3.27.0', '>=26 <29'],
+      ['3.25.1', '>=26 <29'],
+      ['3.25.0', '>=25 <28'],
+      ['3.22.1', '>=25 <28'],
+      ['3.22.0', '>=24 <27'],
+      ['3.21.0', '>=24 <27'],
+      ['3.19.0', '>=23 <26'],
+      ['3.18.0', '>=22 <25'],
+      ['3.16.1', '>=22 <25'],
+    ])('has the erlang constraint of rebar3 %s as %s', (version, erlang) => {
+      expect(assetTemplate('rebar3').constraints?.(version, ['rebar3'])).toEqual({ erlang });
+    });
+
+    it.each(['3.16.0', '3.15.2', 'not-a-version'])('has no rebar3 constraint for %s', (version) => {
+      expect(assetTemplate('rebar3').constraints?.(version, ['rebar3'])).toBeUndefined();
+    });
+
     it('maps the github release tools to their repository with semver', () => {
       expect(toolSources['gh']).toEqual({
         datasource: 'github-releases',
@@ -379,7 +398,7 @@ describe('tools', () => {
         typeof template === 'object' && template.computeMissing ? [tool] : [],
       );
 
-      expect(computed.sort()).toEqual(['aube', 'bazelisk', 'protoc', 'scala']);
+      expect(computed.sort()).toEqual(['aube', 'bazelisk', 'protoc', 'rebar3', 'scala']);
       expect(old.sort()).toEqual([
         'buildx',
         'docker-compose',
@@ -456,6 +475,10 @@ describe('tools', () => {
       const scala = toolFiles['scala'];
       expect(typeof scala === 'object' ? scala.files('2.13.16') : []).toEqual([
         { name: 'scala-2.13.16.tgz' },
+      ]);
+      const rebar3 = toolFiles['rebar3'];
+      expect(typeof rebar3 === 'object' ? rebar3.files('3.28.1') : []).toEqual([
+        { name: 'rebar3' },
       ]);
     });
 

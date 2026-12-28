@@ -282,6 +282,9 @@ ENV PYTHON_VERSION=3.13.18
 # renovate: datasource=github-releases depName=python packageName=containerbase/python-prebuild
 ENV PYTHON_VERSION=3.14.11
 
+# renovate: datasource=github-releases depName=rebar3 packageName=erlang/rebar3
+ENV REBAR3_VERSION=3.28.1
+
 # renovate: datasource=npm depName=renovate
 ENV RENOVATE_VERSION=43.288.0
 
