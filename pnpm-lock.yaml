@@ -195,8 +195,8 @@ importers:
         specifier: 2.0.1
         version: 2.0.1
       '@nodable/flexible-xml-parser':
-        specifier: 1.11.5
-        version: 1.11.5
+        specifier: 1.11.6
+        version: 1.11.6
       '@renovatebot/pep440':
         specifier: 6.0.1
         version: 6.0.1
@@ -497,8 +497,8 @@ packages:
   '@nodable/entities@3.1.0':
     resolution: {integrity: sha512-LsS/DjHr+uDM647Gru/cA8+J3a3HfhttwCKLyuoyN7yXTFCxKBtSgMQBvrW9yNPa2/zDRUNuGPaH5QUFoa4arQ==}
 
-  '@nodable/flexible-xml-parser@1.11.5':
-    resolution: {integrity: sha512-H/iEMQVBVdGA+ugLdzUozlqplE/rZ/Vd6SweEelNOe5ArUBkeCfNenx8phtrd54hUTAzZg+rqL5WCt/ILrseig==}
+  '@nodable/flexible-xml-parser@1.11.6':
+    resolution: {integrity: sha512-vvMDFtyS/m8cywEcVyvmlVQME5A/YNahKCzuYN/dtAqzPT/wsGyBVhs86YrePqX68xLcHL/snHVK1ul9W6iGgg==}
 
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
@@ -3901,7 +3901,7 @@ snapshots:
 
   '@nodable/entities@3.1.0': {}
 
-  '@nodable/flexible-xml-parser@1.11.5':
+  '@nodable/flexible-xml-parser@1.11.6':
     dependencies:
       '@nodable/base-output-builder': 2.0.1
       '@nodable/compact-builder': 2.0.1
