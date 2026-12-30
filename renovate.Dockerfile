@@ -110,7 +110,7 @@ ENV GIT_VERSION=2.56.1
 ENV GIT_LFS_VERSION=3.8.1
 
 # renovate: datasource=github-releases depName=gleam packageName=gleam-lang/gleam
-ENV GLEAM_VERSION=1.19.2
+ENV GLEAM_VERSION=1.20.0
 
 # renovate: datasource=github-releases depName=golang packageName=containerbase/golang-prebuild
 ENV GOLANG_VERSION=1.26.12
